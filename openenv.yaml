@@ -1,0 +1,7 @@
+spec_version: 1
+name: mediator_env
+type: custom
+runtime: python
+app: server.app:app
+port: 7860
+description: "E-commerce dispute mediation environment for training RL agents on budget/loyalty trade-offs."
